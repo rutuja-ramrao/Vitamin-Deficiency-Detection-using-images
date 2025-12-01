@@ -1,0 +1,400 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>VitaDetect â€¢ AI Health Analysis</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='auth.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon">ðŸ§¬</div>
+                <span>VitaDetect</span>
+            </div>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <button class="nav-btn" onclick="openModal('login')">Get Started â†’</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content fade-up">
+            <div class="badge">
+                <span class="shield-icon">ðŸ›¡ï¸</span> AI-Powered Health Analysis
+            </div>
+
+            <h1>Detect Vitamin Deficiencies Through Facial Analysis</h1>
+
+            <p class="hero-text">
+                Advanced AI technology analyzes your facial features to identify potential vitamin deficiencies.
+                Get instant results and personalized health recommendations.
+            </p>
+
+            <div class="cta-group">
+                <button class="primary-cta" onclick="openModal('signup')">Start Free Analysis â†’</button>
+                <button class="secondary-cta">Learn More</button>
+            </div>
+
+            <div class="stats-row">
+                <div class="stat">
+                    <h3>98%</h3>
+                    <p>Accuracy Rate</p>
+                </div>
+                <div class="divider"></div>
+                <div class="stat">
+                    <h3>10K+</h3>
+                    <p>Users Trusted</p>
+                </div>
+                <div class="divider"></div>
+                <div class="stat">
+                    <h3>Instant</h3>
+                    <p>Results</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-image fade-up delay-1">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80"
+                alt="Doctor and Patient">
+
+            <!-- Floating Card -->
+            <div class="float-card">
+                <div class="float-icon">ðŸ’š</div>
+                <div>
+                    <h4>Health Score</h4>
+                    <p class="score">Excellent</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" class="section features-section">
+        <div class="section-header fade-up">
+            <h2>Why Choose VitaDetect?</h2>
+            <p>Experience the future of health monitoring with our advanced AI-powered platform</p>
+        </div>
+
+        <div class="features-grid-lg">
+            <div class="feature-card-lg fade-up">
+                <div class="icon-box blue">âš¡</div>
+                <h3>Instant Analysis</h3>
+                <p>Get your vitamin deficiency analysis in seconds. Our AI processes your image instantly and provides
+                    detailed results.</p>
+            </div>
+            <div class="feature-card-lg fade-up delay-1">
+                <div class="icon-box green">ðŸ›¡ï¸</div>
+                <h3>Secure & Private</h3>
+                <p>Your health data is encrypted and secure. We prioritize your privacy with industry-leading security
+                    measures.</p>
+            </div>
+            <div class="feature-card-lg fade-up delay-2">
+                <div class="icon-box purple">ðŸ’œ</div>
+                <h3>Personalized Recommendations</h3>
+                <p>Receive customized diet plans and supplement suggestions based on your specific deficiency profile.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="about-container">
+            <div class="about-text fade-up">
+                <div class="badge">About Us</div>
+                <h2>Advanced AI Technology for Better Health</h2>
+                <p>VitaDetect uses cutting-edge artificial intelligence and machine learning algorithms to analyze
+                    facial features and detect potential vitamin deficiencies.</p>
+                <p>Our system has been trained on thousands of cases and can identify subtle signs that may indicate
+                    deficiencies in vitamins A, B12, C, D, E, and more.</p>
+
+                <ul class="about-list">
+                    <li>
+                        <span class="list-dot blue"></span>
+                        <div>
+                            <h4>Non-Invasive Testing</h4>
+                            <p>No blood tests or doctor visits required. Simply upload a photo.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="list-dot green"></span>
+                        <div>
+                            <h4>Track Your Progress</h4>
+                            <p>Monitor your health improvements over time with our history tracking.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="list-dot purple"></span>
+                        <div>
+                            <h4>Expert Recommendations</h4>
+                            <p>Get actionable advice from nutrition experts and health professionals.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="about-stats fade-up delay-1">
+                <div class="stats-card">
+                    <div class="stat-row">
+                        <div class="stat-icon blue">ðŸ‘¥</div>
+                        <div>
+                            <h3>10,000+</h3>
+                            <p>Active Users</p>
+                        </div>
+                    </div>
+                    <div class="stat-row">
+                        <div class="stat-icon green">ðŸ›¡ï¸</div>
+                        <div>
+                            <h3>100%</h3>
+                            <p>Data Security</p>
+                        </div>
+                    </div>
+                    <div class="stat-row">
+                        <div class="stat-icon purple">ðŸ’œ</div>
+                        <div>
+                            <h3>98%</h3>
+                            <p>Accuracy Rate</p>
+                        </div>
+                    </div>
+
+                    <button class="primary-cta full-width" onclick="openModal('signup')">Start Your Free Analysis
+                        â†’</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="section-header fade-up">
+            <h2>Get In Touch</h2>
+            <p>Have questions? We're here to help you on your health journey.</p>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-card fade-up">
+                <div class="icon-box blue">âœ‰ï¸</div>
+                <h3>Email Us</h3>
+                <p>Our team typically responds within 24 hours</p>
+                <a href="mailto:support@vitadetect.com" class="contact-link">support@vitadetect.com</a>
+            </div>
+            <div class="contact-card fade-up delay-1">
+                <div class="icon-box green">ðŸ“ž</div>
+                <h3>Call Us</h3>
+                <p>Mon-Fri from 9am to 6pm</p>
+                <a href="tel:+1234567890" class="contact-link">+1 (234) 567-890</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <div class="logo-icon">ðŸ§¬</div>
+                <span>VitaDetect</span>
+            </div>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+            <p class="copyright">Â© 2025 VitaDetect. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Auth Modal -->
+    <div id="authModal" class="modal-overlay">
+        <div class="modal-container">
+            <button class="close-modal" onclick="closeModal()">Ã—</button>
+
+            <div class="modal-content">
+                <!-- Toggle Switch -->
+                <div class="auth-toggle">
+                    <button id="loginBtn" class="toggle-btn active">Login</button>
+                    <button id="signupBtn" class="toggle-btn">Sign Up</button>
+                </div>
+
+                <!-- Login Form -->
+                <form action="/login" method="POST" id="loginForm" class="auth-form">
+                    <div class="form-header">
+                        <h2>Welcome Back</h2>
+                        <p>Please enter your details to sign in.</p>
+                    </div>
+
+                    {% if error and page=='login' %}
+                    <div class="alert error">{{ error }}</div>
+                    <script>
+                        window.onload = function () { openModal('login'); }
+                    </script>
+                    {% endif %}
+
+                    {% if success and page=='login' %}
+                    <div class="alert success">{{ success }}</div>
+                    <script>
+                        window.onload = function () { openModal('login'); }
+                    </script>
+                    {% endif %}
+
+                    <div class="divider"></div>
+                    <div class="stat">
+                        <h3>10K+</h3>
+                        <p>Users Trusted</p>
+                    </div>
+                    <div class="divider"></div>
+                    <div class="stat">
+                        <h3>Instant</h3>
+                        <p>Results</p>
+                    </div>
+            </div>
+        </div>
+
+        <div class="hero-image fade-up delay-1">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80"
+                alt="Doctor and Patient">
+
+            <!-- Floating Card -->
+            <div class="float-card">
+                <div class="float-icon">ðŸ’š</div>
+                <div>
+                    <h4>Health Score</h4>
+                    <p class="score">Excellent</p>
+                </div>
+            </div>
+        </div>
+        </header>
+
+        <!-- Features Section -->
+        <section id="features" class="section features-section">
+            <div class="section-header fade-up">
+                <h2>Why Choose VitaDetect?</h2>
+                <p>Experience the future of health monitoring with our advanced AI-powered platform</p>
+            </div>
+
+            <div class="features-grid-lg">
+                <div class="feature-card-lg fade-up">
+                    <div class="icon-box blue">âš¡</div>
+                    <h3>Instant Analysis</h3>
+                    <p>Get your vitamin deficiency analysis in seconds. Our AI processes your image instantly and
+                        provides
+                        detailed results.</p>
+                </div>
+                <div class="feature-card-lg fade-up delay-1">
+                    <div class="icon-box green">ðŸ›¡ï¸</div>
+                    <h3>Secure & Private</h3>
+                    <p>Your health data is encrypted and secure. We prioritize your privacy with industry-leading
+                        security
+                        measures.</p>
+                </div>
+                <div class="feature-card-lg fade-up delay-2">
+                    <div class="icon-box purple">ðŸ’œ</div>
+                    <h3>Personalized Recommendations</h3>
+                    <p>Receive customized diet plans and supplement suggestions based on your specific deficiency
+                        profile.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <div class="about-container">
+                <div class="about-text fade-up">
+                    <div class="badge">About Us</div>
+                    <h2>Advanced AI Technology for Better Health</h2>
+                    <p>VitaDetect uses cutting-edge artificial intelligence and machine learning algorithms to analyze
+                        facial features and detect potential vitamin deficiencies.</p>
+                    <p>Our system has been trained on thousands of cases and can identify subtle signs that may indicate
+                        deficiencies in vitamins A, B12, C, D, E, and more.</p>
+
+                    <ul class="about-list">
+                        <li>
+                            <span class="list-dot blue"></span>
+                            <div>
+                                <h4>Non-Invasive Testing</h4>
+                                <p>No blood tests or doctor visits required. Simply upload a photo.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="list-dot green"></span>
+                            <div>
+                                <h4>Track Your Progress</h4>
+                                <p>Monitor your health improvements over time with our history tracking.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="list-dot purple"></span>
+                            <div>
+                                <h4>Expert Recommendations</h4>
+                                <p>Get actionable advice from nutrition experts and health professionals.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="about-stats fade-up delay-1">
+                    <div class="stats-card">
+                        <div class="stat-row">
+                            <div class="stat-icon blue">ðŸ‘¥</div>
+                            <div>
+                                <h3>10,000+</h3>
+                                <p>Active Users</p>
+                            </div>
+                        </div>
+                        <div class="stat-row">
+                            <div class="stat-icon green">ðŸ›¡ï¸</div>
+                            <div>
+                                <h3>100%</h3>
+                                <p>Data Security</p>
+                            </div>
+                        </div>
+                        <div class="stat-row">
+                            <div class="stat-icon purple">ðŸ’œ</div>
+                            <div>
+                                <h3>98%</h3>
+                                <p>Accuracy Rate</p>
+                            </div>
+                        </div>
+
+                        <button class="primary-cta full-width" onclick="openModal('signup')">Start Your Free Analysis
+                            â†’</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="section-header fade-up">
+                <h2>Get In Touch</h2>
+                <p>Have questions? We're here to help you on your health journey.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-card fade-up">
+                    <div class="icon-box blue">âœ‰ï¸</div>
+                    <h3>Email Us</h3>
+                    <p>Our team typically responds within 24 hours</p>
+                    <a href="mailto:support@vitadetect.com" class="contact-link">support@vitadetect.com</a>
+                </div>
+                <div class="contact-card fade-up delay-1">
+                    <div class="icon-box green">ðŸ“ž</div>
+                    <h3>Call Us</h3>
+                    <p>Mon-Fri from 9am to 6pm</p>
+                    <a href="tel:+1234567890" class="contact-link">+1 (234) 567-890</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">

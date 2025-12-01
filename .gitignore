@@ -1,0 +1,54 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+env/
+ENV/
+.venv/
+venv/
+
+# Datasets
+data/
+dataset/
+datasets/
+*.csv
+
+# Model weights
+models/
+checkpoints/
+*.pt
+*.pth
+*.h5
+*.hdf5
+
+# Database files
+*.db
+
+# User uploaded files
+static/uploads/
+uploads/
+
+# Logs
+*.log
+
+# Reports
+*.pdf
+static/reports/*.pdf
+
+# System + IDE files
+.vscode/
+.idea/
+.DS_Store
+
+# Flask session / compiled files
+instance/
+*.pickle
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node modules (if any)
+node_modules/

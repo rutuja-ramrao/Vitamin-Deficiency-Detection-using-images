@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Help - VitaDetect</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='help.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="page-header">
+        <div class="header-content">
+            <a href="/dashboard" class="back-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7" />
+                </svg>
+            </a>
+            <div class="header-info">
+                <div class="logo-icon">🧬</div>
+                <div class="header-text">
+                    <h1>Contact & Help</h1>
+                    <p>We're here to assist you</p>
+                </div>
+            </div>
+            <a href="/logout" class="logout-btn">
+                <span>⎋</span> Logout
+            </a>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- Contact Options Cards -->
+        <div class="contact-cards-grid">
+            <div class="contact-card">
+                <div class="icon-wrapper blue">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                </div>
+                <h3>Email Us</h3>
+                <p class="contact-detail">support@vitadetect.com</p>
+                <button class="action-btn">Send Email</button>
+            </div>
+
+            <div class="contact-card">
+                <div class="icon-wrapper green">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                        </path>
+                    </svg>
+                </div>
+                <h3>Call Us</h3>
+                <p class="contact-detail">+1 (555) 123-4567</p>
+                <button class="action-btn">Call Now</button>
+            </div>
+
+            <div class="contact-card">
+                <div class="icon-wrapper purple">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                    </svg>
+                </div>
+                <h3>Live Chat</h3>
+                <p class="contact-detail">Available 24/7</p>
+                <button class="action-btn">Start Chat</button>
+            </div>
+        </div>
+
+        <!-- Contact Form & Info Section -->
+        <div class="info-grid">
+            <!-- Left Column: Form -->
+            <div class="form-section">
+                <h2>Send Us a Message</h2>
+                <p class="section-subtitle">Fill out the form below and we'll get back to you soon</p>
+
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Subject</label>
+                        <input type="text" placeholder="How can we help you?">
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea placeholder="Tell us more about your inquiry..." rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                        Send Message
+                    </button>
+                </form>
+            </div>
+
+            <!-- Right Column: Info -->
+            <div class="info-sidebar">
+                <!-- Our Office -->
+                <div class="info-card">
+                    <h3>Our Office</h3>
+                    <p class="card-subtitle">Visit us at our headquarters</p>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <div class="info-text">
+                            <h4>Address</h4>
+                            <p>123 Health Tech Plaza</p>
+                            <p>Medical District</p>
+                            <p>San Francisco, CA 94103</p>
+                            <p>United States</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                </path>
+                            </svg>
+                        </div>
+                        <div class="info-text">
+                            <h4>Phone</h4>
+                            <p>Main: +1 (555) 123-4567</p>
+                            <p>Support: +1 (555) 123-4568</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </div>
+                        <div class="info-text">
+                            <h4>Email</h4>
+                            <p>General: info@vitadetect.com</p>
+                            <p>Support: support@vitadetect.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Business Hours -->
+                <div class="info-card business-hours">
+                    <h3>Business Hours</h3>
+
+                    <div class="hours-row">
+                        <span>Monday - Friday</span>
+                        <span class="time">9:00 AM - 6:00 PM</span>
+                    </div>
+                    <div class="hours-row">
+                        <span>Saturday</span>
+                        <span class="time">10:00 AM - 4:00 PM</span>
+                    </div>
+                    <div class="hours-row">
+                        <span>Sunday</span>
+                        <span class="closed">Closed</span>
+                    </div>
+
+                    <p class="emergency-note">Emergency support available 24/7 via email</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Meet Our Team -->
+        <div class="team-section">
+            <h2>Meet Our Team</h2>
+            <p class="section-subtitle">Dedicated experts committed to your health</p>
+
+            <div class="team-grid">
+                <!-- Member 1 -->
+                <div class="team-card">
+                    <div class="member-image">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=300&h=300&fit=crop"
+                            alt="Dr. Sarah Johnson">
+                    </div>
+                    <h3>Dr. Sarah Johnson</h3>
+                    <p class="member-role">Medical Advisor</p>
+                    <button class="contact-member-btn">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                            </path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        Contact
+                    </button>
+                </div>
+
+                <!-- Member 2 -->
+                <div class="team-card">
+                    <div class="member-image">
+                        <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=300&h=300&fit=crop"
+                            alt="Michael Chen">
+                    </div>
+                    <h3>Michael Chen</h3>
+                    <p class="member-role">AI Research Lead</p>
+                    <button class="contact-member-btn">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                            </path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        Contact
+                    </button>
+                </div>
+
+                <!-- Member 3 -->
+                <div class="team-card">
+                    <div class="member-image">
+                        <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=300&h=300&fit=crop"
+                            alt="Emily Rodriguez">
+                    </div>
+                    <h3>Emily Rodriguez</h3>
+                    <p class="member-role">Nutrition Specialist</p>
+                    <button class="contact-member-btn">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                            </path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        Contact
+                    </button>
+                </div>
+
+                <!-- Member 4 -->
+                <div class="team-card">
+                    <div class="member-image">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&h=300&fit=crop"
+                            alt="David Park">
+                    </div>
+                    <h3>David Park</h3>
+                    <p class="member-role">Technical Support</p>
+                    <button class="contact-member-btn">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                            </path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        Contact
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- FAQ Section -->
+        <div class="faq-section">
+            <div class="faq-header">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                    <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+                <h2>Frequently Asked Questions</h2>
+                <p>Find quick answers to common questions</p>
+            </div>
+
+            <div class="faq-grid">
+                <div class="faq-card">
+                    <h3>How accurate is the vitamin deficiency detection?</h3>
+                    <p>Our AI system has been trained on thousands of images and achieves high accuracy rates. However,
+                        results should always be confirmed with blood tests and professional medical advice.</p>
+                </div>
+
+                <div class="faq-card">
+                    <h3>What types of images should I upload?</h3>
+                    <p>Upload clear, well-lit photos of your face or affected areas. Avoid heavy makeup, filters, or
+                        poor lighting for best results.</p>
+                </div>
+
+                <div class="faq-card">
+                    <h3>Is my data secure and private?</h3>
+                    <p>Yes, we use industry-standard encryption and security measures to protect your data. Your images
+                        and results are private and never shared without your consent.</p>
+                </div>
+
+                <div class="faq-card">
+                    <h3>How often should I perform analysis?</h3>
+                    <p>We recommend monthly scans to track your progress, especially if you're following our diet
+                        recommendations or taking supplements.</p>
+                </div>
+            </div>
+
+            <div class="faq-footer">
+                <p class="footer-title">Still have questions?</p>
+                <p class="footer-subtitle">Our support team is ready to help you</p>
+                <button class="contact-support-btn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                    </svg>
+                    Contact Support
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Help Button -->
+    <button class="help-fab">?</button>
+</body>
+
+</html>

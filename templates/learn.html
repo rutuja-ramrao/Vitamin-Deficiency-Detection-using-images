@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vitamin Deficiency Detection</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1 style="margin-bottom:10px;">Vitamin Deficiency Detection</h1>
+        <p style="font-size:15px; margin-top:-5px;">Upload an oral cavity image to analyze deficiency</p>
+
+        <form action="/" method="POST" enctype="multipart/form-data">
+            <input type="file" name="image" required><br>
+            <button type="submit">Predict</button>
+        </form>
+
+        {% if filename %}
+            <img src="/static/uploads/{{ filename }}">
+        {% endif %}
+
+        {% if prediction %}
+            <h2>Prediction: {{ prediction }}</h2>
+        {% endif %}
+
+        {% if confidence %}
+            <h3>Confidence: {{ confidence }}%</h3>
+        {% endif %}
+
+        {% if suggestion %}
+            <div class="suggestion-box">
+                <b>Treatment Suggestion:</b> {{ suggestion }}
+            </div>
+
+            <!-- Download report -->
+            <form action="/download_report" method="POST">
+                <input type="hidden" name="image" value="{{ filename }}">
+                <input type="hidden" name="prediction" value="{{ prediction }}">
+                <input type="hidden" name="confidence" value="{{ confidence }}">
+                <input type="hidden" name="suggestion" value="{{ suggestion }}">
+                <button type="submit" style="background:#ffc400;">Download Report</button>
+            </form>
+
+            <!-- Learn more -->
+            <form action="/learn_more" method="POST">
+                <input type="hidden" name="prediction" value="{{ prediction }}">
+                <button type="submit" style="margin-top:10px; background:#00e5ff;">Learn More</button>
+            </form>
+        {% endif %}
+    </div>
+</body>
+</html>

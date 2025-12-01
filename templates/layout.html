@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ title or "Vitamin Deficiency Detection" }}</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="light">
+
+<div class="sidebar">
+    <div class="logo">🧬</div>
+    <h2 class="app-name">VitScan AI</h2>
+
+    <ul class="menu">
+        <li class="{% if active=='dashboard' %}active{% endif %}"><a href="/dashboard">🏠 Dashboard</a></li>
+        <li class="{% if active=='predict' %}active{% endif %}"><a href="/predict">🔍 Predict Deficiency</a></li>
+        <li class="{% if active=='reports' %}active{% endif %}"><a href="/reports">📑 Reports History</a></li>
+        <li class="{% if active=='profile' %}active{% endif %}"><a href="/profile">👤 Profile</a></li>
+        <li><a href="/logout" class="logout">🚪 Logout</a></li>
+    </ul>
+</div>
+<button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+<div class="main">
+    {% block content %}{% endblock %}
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

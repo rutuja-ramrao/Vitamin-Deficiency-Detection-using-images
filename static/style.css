@@ -1,0 +1,89 @@
+:root {
+    --side-bg: #0c1c3c;
+    --side-hover: rgba(255, 255, 255, 0.08);
+    --primary: #2261ff;
+    --primary-soft: #e8f0ff;
+    --text: #1b1b1b;
+    --radius: 14px;
+}
+/* DARK MODE THEME */
+.dark {
+    --side-bg: #111827;
+    --side-hover: rgba(255, 255, 255, 0.1);
+    --primary: #3b82f6;
+    --primary-soft: #1e293b;
+    --text: #f1f5f9;
+    background: #0f172a;
+}
+
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Poppins, sans-serif; }
+
+body { display: flex; background: #f5f8ff; }
+
+/* Sidebar */
+.sidebar {
+    width: 240px;
+    background: var(--side-bg);
+    min-height: 100vh;
+    color: white;
+    padding: 32px 22px;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+.logo { font-size: 32px; margin-bottom: 6px; }
+.app-name { font-size: 20px; font-weight: 600; margin-bottom: 40px; }
+.menu { list-style: none; display: flex; flex-direction: column; gap: 4px; }
+.menu li a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 10px;
+    display: block;
+    border-radius: 8px;
+    transition: .25s;
+}
+.menu li.active a,
+.menu li a:hover { background: var(--side-hover); }
+.logout { color: #ffdddd; }
+
+/* Main content */
+.main {
+    margin-left: 260px;
+    padding: 32px;
+    width: calc(100% - 260px);
+}
+
+/* Card */
+.card {
+    background: white;
+    border-radius: var(--radius);
+    padding: 24px;
+    box-shadow: 0px 6px 18px rgba(0,0,0,0.08);
+    animation: fadeSlide .5s ease;
+}
+
+/* Animations */
+@keyframes fadeSlide {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+/* Theme Toggle Button */
+.theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 28px;
+    font-size: 20px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.25);
+    transition: 0.25s;
+    z-index: 1000;
+}
+.theme-toggle:hover {
+    transform: scale(1.08);
+}

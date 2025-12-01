@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result Summary - VitaDetect</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='result.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="page-header">
+        <div class="header-content">
+            <a href="/dashboard" class="back-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7" />
+                </svg>
+            </a>
+            <div class="header-info">
+                <div class="logo-icon">🧬</div>
+                <div class="header-text">
+                    <h1>Result Summary</h1>
+                    <p>Analysis complete</p>
+                </div>
+            </div>
+            <a href="/logout" class="logout-btn">
+                <span>⎋</span> Logout
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="result-wrapper">
+            <!-- LEFT – IMAGE -->
+            <div class="result-left">
+                <img src="/static/uploads/{{ report.image }}" class="result-image">
+                <p class="completed-text">Prediction Completed ✔</p>
+            </div>
+
+            <!-- RIGHT – RESULTS -->
+            <div class="result-right">
+                <h2 class="result-title">{{ report.prediction }}</h2>
+
+                <p class="conf-label">Confidence Score:</p>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: {{ report.confidence }}%;"></div>
+                </div>
+                <p class="conf-value">{{ report.confidence }}%</p>
+
+                <div class="suggest-box">
+                    <h3>Dietary Suggestions</h3>
+                    <ul>
+                        <li>Consult doctor for accurate nutritional guidance</li>
+                    </ul>
+                </div>
+
+                <!-- BUTTONS BLOCK -->
+                <div class="button-row">
+                    <a href="/predict"><button class="rect-btn">🔍 Analyze Another</button></a>
+                    <a href="/reports"><button class="rect-btn">📑 View Reports</button></a>
+                    <a href="/download_pdf/{{ report.id }}"><button class="rect-btn">⬇ Download PDF</button></a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Help Button -->
+    <button class="help-fab">?</button>
+</body>
+
+</html>

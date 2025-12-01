@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diet Suggestions - VitaDetect</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='diet.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="page-header">
+        <div class="header-content">
+            <a href="/dashboard" class="back-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7" />
+                </svg>
+            </a>
+            <div class="header-info">
+                <div class="logo-icon">🧬</div>
+                <div class="header-text">
+                    <h1>Diet Suggestions</h1>
+                    <p>Personalized nutrition plan</p>
+                </div>
+            </div>
+            <a href="/logout" class="logout-btn">
+                <span>⎋</span> Logout
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="page-title">
+            <h2>Your Personalized Nutrition Plan</h2>
+            <p>Based on your analysis results, we've created a customized diet plan to help address your vitamin
+                deficiencies</p>
+        </div>
+
+        <!-- Tab Navigation -->
+        <div class="tab-nav">
+            <button class="tab-btn active" data-tab="meal-plans">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path>
+                    <path d="M7 2v20"></path>
+                    <path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path>
+                </svg>
+                Meal Plans
+            </button>
+            <button class="tab-btn" data-tab="vitamin-foods">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M12 16v-4"></path>
+                    <path d="M12 8h.01"></path>
+                </svg>
+                Vitamin-Rich Foods
+            </button>
+            <button class="tab-btn" data-tab="shopping-list">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                Shopping List
+            </button>
+        </div>
+
+        <!-- Meal Plans Tab -->
+        <div class="tab-content active" id="meal-plans">
+            <!-- Breakfast -->
+            <section class="meal-section">
+                <h3 class="meal-header">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                    </svg>
+                    Breakfast Options
+                </h3>
+
+                <div class="meal-grid">
+                    <div class="meal-card">
+                        <h4>Vitamin D Boost Breakfast</h4>
+                        <div class="meal-time">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            7:00 AM - 8:00 AM
+                        </div>
+                        <div class="meal-items">
+                            <p><strong>Items:</strong></p>
+                            <ul>
+                                <li>2 Boiled Eggs</li>
+                                <li>Fortified Milk (1 glass)</li>
+                                <li>Salmon Toast</li>
+                                <li>Orange Juice</li>
+                            </ul>
+                        </div>
+                        <div class="meal-footer">
+                            <div class="calories">
+                                <span class="label">Calories</span>
+                                <span class="value">450 kcal</span>
+                            </div>
+                            <div class="nutrients">
+                                <span class="nutrient-badge">Vitamin D</span>
+                                <span class="nutrient-badge">Protein</span>
+                                <span class="nutrient-badge">Omega-3</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="meal-card">
+                        <h4>Energy Power Bowl</h4>
+                        <div class="meal-time">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            7:00 AM - 8:00 AM
+                        </div>
+                        <div class="meal-items">
+                            <p><strong>Items:</strong></p>
+                            <ul>
+                                <li>Greek Yogurt</li>
+                                <li>Mixed Berries</li>
+                                <li>Granola</li>
+                                <li>Honey</li>
+                                <li>Chia Seeds</li>
+                            </ul>
+                        </div>
+                        <div class="meal-footer">
+                            <div class="calories">
+                                <span class="label">Calories</span>
+                                <span class="value">380 kcal</span>
+                            </div>
+                            <div class="nutrients">
+                                <span class="nutrient-badge">Vitamin B12</span>
+                                <span class="nutrient-badge">Calcium</span>
+                                <span class="nutrient-badge">Antioxidants</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Lunch -->
+            <section class="meal-section">
+                <h3 class="meal-header">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path>
+                        <path d="M7 2v20"></path>
+                        <path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path>
+                    </svg>
+                    Lunch Options
+                </h3>
+
+                <div class="meal-grid">
+                    <div class="meal-card">
+                        <h4>Balanced Nutrient Lunch</h4>
+                        <div class="meal-time">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            12:00 PM - 1:00 PM
+                        </div>
+                        <div class="meal-items">
+                            <p><strong>Items:</strong></p>
+                            <ul>
+                                <li>Grilled Chicken Breast</li>
+                                <li>Quinoa</li>
+                                <li>Steamed Broccoli</li>
+                                <li>Mixed Salad</li>
+                                <li>Olive Oil Dressing</li>
+                            </ul>
+                        </div>
+                        <div class="meal-footer">
+                            <div class="calories">
+                                <span class="label">Calories</span>
+                                <span class="value">550 kcal</span>
+                            </div>
+                            <div class="nutrients">
+                                <span class="nutrient-badge">Protein</span>
+                                <span class="nutrient-badge">Vitamin K</span>
+                                <span class="nutrient-badge">Fiber</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="meal-card">
+                        <h4>Mediterranean Delight</h4>
+                        <div class="meal-time">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            12:00 PM - 1:00 PM
+                        </div>
+                        <div class="meal-items">
+                            <p><strong>Items:</strong></p>
+                            <ul>
+                                <li>Grilled Fish</li>
+                                <li>Brown Rice</li>
+                                <li>Roasted Vegetables</li>
+                                <li>Hummus</li>
+                                <li>Whole Wheat Pita</li>
+                            </ul>
+                        </div>
+                        <div class="meal-footer">
+                            <div class="calories">
+                                <span class="label">Calories</span>
+                                <span class="value">520 kcal</span>
+                            </div>
+                            <div class="nutrients">
+                                <span class="nutrient-badge">Omega-3</span>
+                                <span class="nutrient-badge">Vitamin D</span>
+                                <span class="nutrient-badge">Complex Carbs</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Dinner -->
+            <section class="meal-section">
+                <h3 class="meal-header">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path>
+                        <path d="M7 2v20"></path>
+                        <path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path>
+                    </svg>
+                    Dinner Options
+                </h3>
+
+                <div class="meal-grid">
+                    <div class="meal-card">
+                        <h4>Light & Nutritious Dinner</h4>
+                        <div class="meal-time">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            7:00 PM - 8:00 PM
+                        </div>
+                        <div class="meal-items">
+                            <p><strong>Items:</strong></p>
+                            <ul>
+                                <li>Baked Salmon</li>
+                                <li>Sweet Potato</li>
+                                <li>Spinach Salad</li>
+                                <li>Avocado</li>
+                                <li>Lemon Water</li>
+                            </ul>
+                        </div>
+                        <div class="meal-footer">
+                            <div class="calories">
+                                <span class="label">Calories</span>
+                                <span class="value">480 kcal</span>
+                            </div>
+                            <div class="nutrients">
+                                <span class="nutrient-badge">Vitamin D</span>
+                                <span class="nutrient-badge">Vitamin E</span>
+                                <span class="nutrient-badge">Healthy Fats</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="meal-card">
+                        <h4>Vegetarian Power Meal</h4>
+                        <div class="meal-time">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            7:00 PM - 8:00 PM
+                        </div>
+                        <div class="meal-items">
+                            <p><strong>Items:</strong></p>
+                            <ul>
+                                <li>Lentil Curry</li>
+                                <li>Brown Rice</li>
+                                <li>Sautéed Kale</li>
+                                <li>Nuts</li>
+                                <li>Herbal Tea</li>
+                            </ul>
+                        </div>
+                        <div class="meal-footer">
+                            <div class="calories">
+                                <span class="label">Calories</span>
+                                <span class="value">450 kcal</span>
+                            </div>
+                            <div class="nutrients">
+                                <span class="nutrient-badge">Iron</span>
+                                <span class="nutrient-badge">Protein</span>
+                                <span class="nutrient-badge">B Vitamins</span>
+                            </div>
+                        </div>
+                        <script>
+                            // Tab switching
+                            const tabBtns = document.querySelectorAll('.tab-btn');
+                            const tabContents = document.querySelectorAll('.tab-content');
+
+                            tabBtns.forEach(btn => {
+                                btn.addEventListener('click', () => {
+                                    const tabName = btn.dataset.tab;
+
+                                    // Remove active class from all
+                                    tabBtns.forEach(b => b.classList.remove('active'));
+                                    tabContents.forEach(c => c.classList.remove('active'));
+
+                                    // Add active class to clicked
+                                    btn.classList.add('active');
+                                    document.getElementById(tabName).classList.add('active');
+                                });
+                            });
+                        </script>
+</body>
+
+</html>

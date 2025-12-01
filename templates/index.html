@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vitamin Deficiency Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="page">
+    <!-- Left side panel / hero -->
+    <aside class="side-panel">
+        <div class="logo-area">
+            <div class="logo-circle">VD</div>
+            <div class="logo-text">
+                <h1>Vitamin Detector</h1>
+                <p>Image-based deficiency analysis</p>
+            </div>
+        </div>
+
+        <div class="side-content">
+            <h2>Early Detection. Better Health.</h2>
+            <p class="side-description">
+                Upload an image of the oral cavity or related region and our model
+                analyzes possible vitamin deficiencies with confidence score and
+                basic suggestions.
+            </p>
+
+            <ul class="steps">
+                <li><span>1</span> Select an image</li>
+                <li><span>2</span> Click <b>Analyze</b></li>
+                <li><span>3</span> View deficiency &amp; suggestions</li>
+            </ul>
+        </div>
+    </aside>
+
+    <!-- Main content -->
+    <main class="main-panel">
+        <header class="top-bar">
+            <h2>Vitamin Deficiency Detection</h2>
+            <span class="tag-pill">ML · Image Processing</span>
+        </header>
+
+        <section class="card upload-card">
+            <h3>Upload Image</h3>
+            <p class="card-subtitle">Supported formats: JPG, PNG</p>
+
+            <form action="/" method="POST" enctype="multipart/form-data" class="upload-form">
+                <label class="file-input-label">
+                    <input type="file" name="image" required>
+                    <span>Choose Image</span>
+                </label>
+                <button type="submit" class="primary-btn">Analyze</button>
+            </form>
+
+            {% if filename %}
+                <div class="preview-section">
+                    <h4>Preview</h4>
+                    <img src="{{ url_for('static', filename='uploads/' ~ filename) }}" alt="Uploaded image preview">
+                </div>
+            {% endif %}
+        </section>
+
+        {% if prediction %}
+        <section class="card result-card">
+            <div class="result-header">
+                <h3>Analysis Result</h3>
+                {% if confidence %}
+                    <span class="confidence-pill">{{ confidence }}% confidence</span>
+                {% endif %}
+            </div>
+
+            <div class="result-main">
+                <div class="result-text">
+                    <p class="result-label">Predicted Deficiency</p>
+                    <p class="result-value">{{ prediction }}</p>
+                </div>
+
+                {% if suggestion %}
+                    <div class="suggestion-box">
+                        <p class="suggestion-title">Basic Suggestion</p>
+                        <p class="suggestion-body">{{ suggestion }}</p>
+                    </div>
+                {% endif %}
+            </div>
+
+            <div class="result-actions">
+                <form action="/download_report" method="POST">
+                    <input type="hidden" name="image" value="{{ filename }}">
+                    <input type="hidden" name="prediction" value="{{ prediction }}">
+                    <input type="hidden" name="confidence" value="{{ confidence }}">
+                    <input type="hidden" name="suggestion" value="{{ suggestion }}">
+                    <button type="submit" class="secondary-btn">Download Report (PDF)</button>
+                </form>
+
+                <form action="/learn_more" method="POST">
+                    <input type="hidden" name="prediction" value="{{ prediction }}">
+                    <button type="submit" class="ghost-btn">Learn More</button>
+                </form>
+            </div>
+        </section>
+        {% endif %}
+    </main>
+</div>
+</body>
+</html>
